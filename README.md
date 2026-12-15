@@ -39,3 +39,7 @@ The website is built with **HTML and CSS only**.
 3. Go to **Settings → Pages**.
 4. Under **Branch**, choose `main` and `/ (root)`, then click **Save**.
 5. After a minute, the site is live at `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/`.
+
+## Photos
+
+Photos are free-to-use images from [Unsplash](https://unsplash.com), linked directly in the HTML and CSS.
