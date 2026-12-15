@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Description shown by search engines (SEO) -->
+  <meta name="description" content="Contact the Shayel team.">
+  <title>Contact | Shayel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header and navigation (same on every page) -->
+  <header>
+    <a href="index.html" class="logo">Shay<span>el</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="trucks.html">Trucks</a>
+      <a href="supplies.html">Supplies</a>
+      <a href="locations.html">Locations</a>
+      <a href="faq.html">FAQ</a>
+      <div class="dropdown">
+        <span>Company ▾</span>
+        <div class="dropdown-menu">
+          <a href="about.html">About Us</a>
+          <a href="revenue-model.html">Revenue Model</a>
+          <a href="advertising.html">Advertising</a>
+          <a href="supply-chain.html">Supply Chain</a>
+        </div>
+      </div>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="login.html">Log In</a>
+      <a href="book.html" class="nav-button">Book Now</a>
+    </nav>
+  </header>
+
+  <div class="page-title">
+    <h1>Contact Us</h1>
+  </div>
+
+  <section class="light">
+    <div class="cards">
+      <div class="card">
+        <div class="icon">📞</div>
+        <h3>Call</h3>
+        <p>920 000 000</p>
+      </div>
+      <div class="card">
+        <div class="icon">✉️</div>
+        <h3>Email</h3>
+        <p>info@shayel.example</p>
+      </div>
+      <div class="card">
+        <div class="icon">🕘</div>
+        <h3>Opening Hours</h3>
+        <p>Saturday – Thursday<br>8:00 AM – 10:00 PM</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Send Us a Message</h2>
+    <form action="thank-you.html" method="get">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="topic">Topic</label>
+      <select id="topic" name="topic">
+        <option>Question about a booking</option>
+        <option>Business account</option>
+        <option>Advertising on our trucks</option>
+        <option>Complaint or suggestion</option>
+      </select>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit" class="button">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer (same on every page) -->
+  <footer>
+    <p class="footer-links">
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="locations.html">Locations</a>
+      <a href="contact.html">Contact</a>
+    </p>
+    <p>&copy; 2026 Shayel Truck &amp; Trailer Rental. University project – not a real company.</p>
+  </footer>
+
+</body>
+</html>

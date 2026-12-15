@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Description shown by search engines (SEO) -->
+  <meta name="description" content="Your Shayel bookings.">
+  <title>My Account | Shayel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header and navigation (same on every page) -->
+  <header>
+    <a href="index.html" class="logo">Shay<span>el</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="trucks.html">Trucks</a>
+      <a href="supplies.html">Supplies</a>
+      <a href="locations.html">Locations</a>
+      <a href="faq.html">FAQ</a>
+      <div class="dropdown">
+        <span>Company ▾</span>
+        <div class="dropdown-menu">
+          <a href="about.html">About Us</a>
+          <a href="revenue-model.html">Revenue Model</a>
+          <a href="advertising.html">Advertising</a>
+          <a href="supply-chain.html">Supply Chain</a>
+        </div>
+      </div>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" class="active">Log In</a>
+      <a href="book.html" class="nav-button">Book Now</a>
+    </nav>
+  </header>
+
+  <div class="page-title">
+    <h1>My Account</h1>
+    <p>Welcome back!</p>
+  </div>
+
+  <section>
+    <h2>My Bookings</h2>
+    <table>
+      <tr>
+        <th>Booking no.</th>
+        <th>Truck</th>
+        <th>Route</th>
+        <th>Date</th>
+        <th>Status</th>
+      </tr>
+      <tr>
+        <td>SH-10482</td>
+        <td>15 ft Truck</td>
+        <td>Dammam → Riyadh</td>
+        <td>20 Dec 2026</td>
+        <td><span class="status upcoming">Upcoming</span></td>
+      </tr>
+      <tr>
+        <td>SH-09871</td>
+        <td>Pickup Truck</td>
+        <td>Khobar → Khobar</td>
+        <td>02 Sep 2026</td>
+        <td><span class="status done">Completed</span></td>
+      </tr>
+    </table>
+    <p style="text-align: center; margin-top: 30px;">
+      <a href="book.html" class="button">New Booking</a>
+      <a href="index.html" class="button outline">Log Out</a>
+    </p>
+  </section>
+
+  <!-- Footer (same on every page) -->
+  <footer>
+    <p class="footer-links">
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="locations.html">Locations</a>
+      <a href="contact.html">Contact</a>
+    </p>
+    <p>&copy; 2026 Shayel Truck &amp; Trailer Rental. University project – not a real company.</p>
+  </footer>
+
+</body>
+</html>

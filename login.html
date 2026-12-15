@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Description shown by search engines (SEO) -->
+  <meta name="description" content="Log in to your Shayel account to manage your bookings.">
+  <title>Log In | Shayel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header and navigation (same on every page) -->
+  <header>
+    <a href="index.html" class="logo">Shay<span>el</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="trucks.html">Trucks</a>
+      <a href="supplies.html">Supplies</a>
+      <a href="locations.html">Locations</a>
+      <a href="faq.html">FAQ</a>
+      <div class="dropdown">
+        <span>Company ▾</span>
+        <div class="dropdown-menu">
+          <a href="about.html">About Us</a>
+          <a href="revenue-model.html">Revenue Model</a>
+          <a href="advertising.html">Advertising</a>
+          <a href="supply-chain.html">Supply Chain</a>
+        </div>
+      </div>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" class="active">Log In</a>
+      <a href="book.html" class="nav-button">Book Now</a>
+    </nav>
+  </header>
+
+  <div class="page-title">
+    <h1>Log In</h1>
+  </div>
+
+  <section class="light">
+    <form action="account.html" method="get" class="small-form">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" minlength="6" required>
+
+      <button type="submit" class="button">Log In</button>
+      <p class="form-note">New to Shayel? <a href="signup.html">Create an account</a></p>
+    </form>
+  </section>
+
+  <!-- Footer (same on every page) -->
+  <footer>
+    <p class="footer-links">
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="locations.html">Locations</a>
+      <a href="contact.html">Contact</a>
+    </p>
+    <p>&copy; 2026 Shayel Truck &amp; Trailer Rental. University project – not a real company.</p>
+  </footer>
+
+</body>
+</html>
