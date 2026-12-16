@@ -16,7 +16,8 @@ The website is built with **HTML and CSS only**.
 | `locations.html` | Branches and one-way drop fees |
 | `faq.html` | Frequently asked questions (click to open) |
 | `book.html` | Booking form (checks required fields) |
-| `confirmation.html` | Booking received page |
+| `payment.html` | Payment page: cash or card |
+| `confirmation.html` / `confirmation-cash.html` | Booking confirmed (card / cash) |
 | `login.html` / `signup.html` | Log in and create account |
 | `account.html` | My bookings |
 | `contact.html` / `thank-you.html` | Contact form and message sent page |

@@ -622,3 +622,50 @@ details p {
   margin-bottom: 20px;
   background-color: var(--light);
 }
+
+/* =========================================================
+   Payment page
+   ========================================================= */
+
+/* Booking summary box */
+.summary {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.summary h3 {
+  text-align: center;
+  color: var(--green);
+}
+
+.summary .small {
+  font-size: 14px;
+  color: #555;
+}
+
+/* The two payment choices side by side */
+.pay-options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.pay-options form {
+  margin: 0;
+  width: 380px;
+}
+
+.pay-options h3 {
+  color: var(--green);
+  margin: 5px 0;
+}
+
+.pay-icon {
+  font-size: 44px;
+}
+
+/* Checkbox line in the cash option */
+.pay-options label input[type="checkbox"] {
+  margin-right: 6px;
+}
